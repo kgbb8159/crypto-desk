@@ -1,34 +1,26 @@
-# 📅 [2026-11-28] 크립토 & 매크로 모닝 브리핑
-
-> DRY_RUN/폴백 초안 — LLM 요약 전 원천 데이터 요약
+# 📅 [2026-11-29] 크립토 & 매크로 모닝 브리핑
 
 ## 1. 🌐 거시경제 & 매크로 지표
-- DXY: 104.01 (0.328%)
-- US10Y: 4.936 (1.815%)
-- SPX: 7297.4902 (1.597%)
+- **DXY (달러인덱스)**: 104.01 (+0.33%) / **US10Y (미 10년물 국채금리)**: 4.936% (+1.82%) / **S&P 500**: 7,297.49 (+1.60%)
+- **연준 금리 경로 & 매크로**: 미 10년물 국채 금리가 4.93%선까지 급등하고 달러가 강세를 보이면서 암호화폐 시장의 단기 상방을 제한하고 있습니다. 비트코인 현물 ETF 자금 유출세가 이어지는 가운데, 현행 FOMC의 고금리 유지 기조로 인해 연준의 단기 지원 가능성은 낮게 평가되고 있습니다. 차기 ECB 총재의 토큰화 은행 예금 선호 발언 등 제도권의 보수적 기조도 부담 요인입니다.
 
 ## 2. 🪙 핵심 종목별 주요 이슈 (BTC, ETH, SOL)
-- BTC: {'last': 59384.9102, 'chg_pct_1d': -0.804, 'symbol': 'BTC-USD', 'source': 'yahoo'}
-  - Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value
-  - Bitcoin 'death cross' is coming. Here's what happened after previous 13.
-  - Bitcoin on course to end seven-week losing streak while trailing stock rebound
-- ETH: {'last': 1647.09, 'chg_pct_1d': -0.842, 'symbol': 'ETH-USD', 'source': 'yahoo'}
-  - Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know
-- SOL: {'last': 70.42, 'chg_pct_1d': -1.621, 'symbol': 'SOL-USD', 'source': 'yahoo'}
+- **BTC ($59,434 / -0.72%)**: 6만 달러를 밑돌며 약보합세 유지. 최근 '데드크로스' 진입 경계감과 함께 라트비아 중앙은행의 비트코인 비축안 반대 등이 악재로 작용 중입니다. 다만 온체인상 휴면 공급량 증가로 과거 하락장 바닥권과 유사한 징후가 포착되었으며, ETF 자금 유출세 지속 여부가 단기 수급의 핵심입니다.
+- **ETH ($1,650 / -0.66%)**: 12월 테스트넷 적용이 승인된 핵심 업데이트 '글램스테르담(Glamsterdam)' 호재를 앞두고 기술적 서포트 구간을 탐색 중입니다.
+- **SOL ($70.81 / -1.08%)**: TVL $45.4억 (-1.45%). 주요 신규 헤드라인 부재('확인 필요') 속 매크로 금리 상승 압력으로 약세 흐름을 동반하고 있습니다.
+- **XRP ($0.9343 / -1.45%)**: 리플이 XRP 레저(XRPL) 내 8억 달러 규모의 스태블코인을 활용하기 위한 대출 기능 도입을 추진하고 있습니다.
 
 ## 3. 🏦 RWA & 기관 서클 생태계 (CRCL, ONDO, LINK)
-- CRCL price: {'last': 49.29, 'chg_pct_1d': 2.113, 'symbol': 'CRCL', 'source': 'yahoo'}
-- CRCL tvl: None
-- ONDO price: {'last': 0.2799, 'chg_pct_1d': -2.561, 'symbol': 'ONDO-USD', 'source': 'yahoo'}
-- ONDO tvl: {'slug': 'ondo-finance', 'name': 'Ondo Finance', 'tvl_usd': 0.0, 'tvl_chg_pct_approx': None, 'url': 'https://defillama.com/protocol/ondo-finance'}
-- LINK price: {'last': 9.112, 'chg_pct_1d': -2.611, 'symbol': 'LINK-USD', 'source': 'yahoo'}
-- LINK tvl: {'slug': 'chainlink', 'name': 'Chainlink', 'tvl_usd': 1645447683.0, 'tvl_chg_pct_approx': -2.189, 'url': 'https://defillama.com/protocol/chainlink'}
+- **CRCL ($49.29 / +2.11%)**: 단기 2%대 반등 성공. 실적 발표 및 Arc 메인넷 관련 최신 공시 이슈는 '확인 필요'.
+- **ONDO ($0.2776 / -3.35%)**: TVL $0 기준 약세 지속. 개별 호재 헤드라인 '확인 필요'.
+- **LINK ($9.24 / -1.24%)**: TVL $16.38억 (+0.05%). 프로젝트 개별 뉴스는 '확인 필요' 상태이나, 인젝티브(Injective)가 SEC에 토큰화 주식 거래 오더북 허가를 요청하는 등 RWA 시장 전반의 규제 접근 시도는 지속되고 있습니다.
 
 ## 4. 🤖 AI & DePIN (TAO)
-- TAO: {'source': 'coingecko', 'last': 182.66, 'chg_pct_1d': -1.342}
+- **TAO ($180.82 / -2.20%)**: 미 증시 AI 종목 반등에도 불구하고 온체인 자금 이탈 영향으로 하락세 유지. 서브넷 확장 및 AI 칩 연동 관련 주요 뉴스는 '확인 필요'.
 
 ## 5. 💡 오늘 하루 체크할 핵심 포인트 (3줄 요약)
-- 매크로(DXY/US10Y)와 BTC ETF 수급 동시 점검
-- CRCL/ONDO/LINK RWA 플로우와 TAO 서브넷 헤드라인 재확인
+1. US10Y 국채금리 급등(4.93%)과 DXY 반등으로 인한 위험자산 전반의 상단 제한 여부.
+2. BTC 6만 달러 재탈환 시도 및 ETH 12월 '글램스테르담' 테스트 관련 기술적 모멘텀 형성 여부.
+3. BTC 현물 ETF의 추가 자금 유출 및 주요 알트코인의 거래량 회복 여부.
 
-🎯 대표님의 현재 평단가 대비 실전 대응 전략: 평단 대비 손실 구간은 거미줄 체결 후 평단 하향을 확인하고, 수익 구간은 분할 익절·비중 조절을 검토 (LLM dry-run 플레이스홀더).
+🎯 대표님의 현재 평단가 대비 실전 대응 전략: 현재 전체 포트폴리오 수익률(-49.8%) 악화 및 미 국채 금리 상승(4.93%)으로 인한 압박이 거세므로, 추매는 지양하고 ETH 업그레이드 등 구체적 반등 모멘텀이 확인될 때까지 기존 거미줄 매수 체결만 대기하며 관망하는 전략을 권장합니다.
