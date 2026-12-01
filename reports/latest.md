@@ -1,36 +1,35 @@
-# 📅 [2026-11-30] 크립토 & 매크로 모닝 브리핑
+# 📅 [2026-12-01] 크립토 & 매크로 모닝 브리핑
+
+> DRY_RUN/폴백 초안 — LLM 요약 전 원천 데이터 요약
 
 ## 1. 🌐 거시경제 & 매크로 지표
-- **달러인덱스(DXY)**: 104.433 (+0.407% 상승)하며 반등세를 나타냄.
-- **미국 10년물 국채금리(US10Y)**: 4.923% (-0.263% 하락)로 소폭 하락했으나 여전히 4.9%대의 높은 수준을 유지.
-- **미 증시(S&P 500)**: 7,356.68 (+0.811% 상승)로 AI 관련주 반등에 힘입어 상승 마감.
-- **연준 금리 경로 및 통화정책**: 10년물 금리가 4.9%대를 지지하는 고금리 여건 속에서 미 증시는 반등했으나, 연준 FOMC의 향후 금리 인하 경로에 대해서는 세부 발표 지표 확인 필요.
+- DXY: 104.449 (0.057%)
+- US10Y: 4.992 (1.402%)
+- SPX: 7383.8501 (0.533%)
 
 ## 2. 🪙 핵심 종목별 주요 이슈 (BTC, ETH, SOL)
-- **BTC ($58,247.0, -2.86%)**:
-  - $58,000~$59,000 선까지 후퇴하며 11월 한 달간 약 25% 하락, 2022년 6월 이후 최악의 월간 실적을 기록할 가능성 고조.
-  - 바이낸스 비상 펀드의 비트코인 재고 소진, 마이크로스트래티지(Strategy)의 MSCI 지수 편출 가능성 등이 단기 가격 압박 요인으로 작용.
-  - 비트코인 현물 ETF는 11월 중순 기준 일일 -$1.8억~$3.0억 달러 규모의 순유출세 지속.
-  - 반면, 말레이시아 최초 샤리아 준수 비트코인 현물 ETF 승인, Anthropic Claude의 양자/암호학적 발견에도 BTC 보안 안전성 입증, 양자 저항성 서명 제안 등은 장기 호재로 존재.
-- **ETH ($1,628.86, -1.56%)**:
-  - 비트코인과 함께 Anthropic Claude의 보안 연구 발표 결과 네트워크 안전성이 재확인됨. 현물 ETF 세부 수급 데이터는 확인 필요.
-- **SOL ($70.69, -0.92%)**:
-  - 온체인 TVL은 약 $45.5억 달러(+0.11%) 수준을 유지 중이나, 가격은 약보합세. 단기 개별 호재는 확인 필요.
-- **XRP ($0.9269, -1.28%)**:
-  - XRP 레저(XRP Ledger) 내 이자 지급 기능을 도입하는 대출 시스템 안건이 투표를 통과하며 금융 유틸리티 확장 호재 발생.
+- BTC: {'last': 60694.3516, 'chg_pct_1d': 1.946, 'symbol': 'BTC-USD', 'source': 'yahoo'}
+  - Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes
+  - Live updates: Bitcoin bounces after disastrous November
+  - Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks
+- ETH: {'last': 1697.3199, 'chg_pct_1d': 2.059, 'symbol': 'ETH-USD', 'source': 'yahoo'}
+  - Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes
+  - Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe
+- SOL: {'last': 73.2, 'chg_pct_1d': 1.008, 'symbol': 'SOL-USD', 'source': 'yahoo'}
 
 ## 3. 🏦 RWA & 기관 서클 생태계 (CRCL, ONDO, LINK)
-- **CRCL ($48.37, -1.86%)**: 서클(Circle) 실적 및 Arc 메인넷 관련 신규 헤드라인은 확인 필요.
-- **ONDO ($0.2726, -1.89%)**: RWA 온체인 TVL 및 세부 프로젝트 업데이트는 확인 필요.
-- **LINK ($9.079, -0.74%)**: 체인링크 디파이 TVL은 약 $15.95억 달러(-2.70%)로 소폭 감소. 신규 기관 파트너십 이슈는 확인 필요.
+- CRCL price: {'last': 50.35, 'chg_pct_1d': 4.137, 'symbol': 'CRCL', 'source': 'yahoo'}
+- CRCL tvl: None
+- ONDO price: {'last': 0.2855, 'chg_pct_1d': 2.103, 'symbol': 'ONDO-USD', 'source': 'yahoo'}
+- ONDO tvl: {'slug': 'ondo-finance', 'name': 'Ondo Finance', 'tvl_usd': 0.0, 'tvl_chg_pct_approx': None, 'url': 'https://defillama.com/protocol/ondo-finance'}
+- LINK price: {'last': 9.155, 'chg_pct_1d': -0.687, 'symbol': 'LINK-USD', 'source': 'yahoo'}
+- LINK tvl: {'slug': 'chainlink', 'name': 'Chainlink', 'tvl_usd': 1625315000.0, 'tvl_chg_pct_approx': 1.472, 'url': 'https://defillama.com/protocol/chainlink'}
 
 ## 4. 🤖 AI & DePIN (TAO)
-- **TAO ($179.60, -3.50%)**:
-  - 매크로 변동성 및 가상자산 전반의 투심 약화로 하락세. 서브넷 확장 및 AI 칩 연동 관련 신규 데이터는 확인 필요.
+- TAO: {'source': 'coingecko', 'last': 185.53, 'chg_pct_1d': 2.469}
 
 ## 5. 💡 오늘 하루 체크할 핵심 포인트 (3줄 요약)
-1. 비트코인은 $58k선 지지력 테스트와 함께 11월 -25% 수준의 월간 최악 하락률 및 ETF 유출세를 기록 중.
-2. 미 10년물 국채금리 4.9%대 고금리와 DXY 강세(104.43)가 이어지는 가운데 증시(AI주)와 크립토 간 디커플링 심화.
-3. XRP의 레저 대출 시스템 투표 통과 외 RWA/AI(CRCL, ONDO, TAO) 섹터 전반은 신규 모멘텀 부재로 약보합 유지.
+- 매크로(DXY/US10Y)와 BTC ETF 수급 동시 점검
+- CRCL/ONDO/LINK RWA 플로우와 TAO 서브넷 헤드라인 재확인
 
-🎯 대표님의 현재 평단가 대비 실전 대응 전략: 전체 포트폴리오 손실률(-50.88%)이 깊고 비트코인의 $58k 지지선 테스트 및 ETF 유출이 진행 중이므로, 추가 낙폭에 대비해 신규 물량 추가를 지양하고 11월 월봉 마감과 수급 진정세를 확인하는 관망 전략을 권장합니다.
+🎯 대표님의 현재 평단가 대비 실전 대응 전략: 평단 대비 손실 구간은 거미줄 체결 후 평단 하향을 확인하고, 수익 구간은 분할 익절·비중 조절을 검토 (LLM dry-run 플레이스홀더).
