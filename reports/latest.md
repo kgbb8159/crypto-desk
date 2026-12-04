@@ -1,33 +1,28 @@
-# 📅 [2026-12-03] 크립토 & 매크로 모닝 브리핑
-
-> DRY_RUN/폴백 초안 — LLM 요약 전 원천 데이터 요약
+# 📅 [2026-12-04] 크립토 & 매크로 모닝 브리핑
 
 ## 1. 🌐 거시경제 & 매크로 지표
-- DXY: 105.085 (0.234%)
-- US10Y: 5.091 (0.296%)
-- SPX: 7416.6602 (0.208%)
+- **DXY (달러인덱스)**: 105.2 (+0.15%)로 소폭 상승하며 미 고용 지표(Payrolls data) 발표를 앞두고 관망세 유지.
+- **US10Y (미 10년물 국채금리)**: 5.076% (보합).
+- **S&P 500**: 7,405.98 (+0.06%).
+- **매크로 요약**: OpenAI 실적 보고서 영향으로 글로벌 테크주 투매가 발생해 가상자산 시장 전반의 압박 요인으로 작용. 연준 금리 경로는 향후 발표될 미 고용 데이터와 물가 지표에 집중될 전망.
 
-## 2. 🪙 핵심 종목별 주요 이슈 (BTC, ETH, SOL)
-- BTC: {'last': 52963.1211, 'chg_pct_1d': -10.031, 'symbol': 'BTC-USD', 'source': 'yahoo'}
-  - Bitcoin slid on a cryptography warning that never said which systems were at risk
-  - Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp
-  - Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027
-- ETH: {'last': 1602.75, 'chg_pct_1d': -2.569, 'symbol': 'ETH-USD', 'source': 'yahoo'}
-- SOL: {'last': 67.85, 'chg_pct_1d': -3.68, 'symbol': 'SOL-USD', 'source': 'yahoo'}
+## 2. 🪙 핵심 종목별 주요 이슈 (BTC, ETH, SOL, XRP)
+- **BTC ($51,810.34, -1.80%)**: 미 정부 및 NSA의 양자 암호화 경고와 테크주 투매 여파로 $50,000 선을 테스트. 일본 메타플래닛(Metaplanet)의 10만 BTC 보유 목표 철회 및 4억 달러 규모 BTC 매도 가능성이 수급 불안을 자극. 반면 비트코인 코어 개발진은 2027년 1월까지 양자 보안 패치 제안을 약속했으며, 초기 마이너들의 1억 8,300만 달러 규모 지갑 이동이 감지됨. (BTC 현물 ETF는 유출세 지속)
+- **ETH ($1,572.62, -2.38%)**: 시장 약세와 동반 하락. ETF 상세 수급 및 개별 헤드라인은 확인 필요.
+- **SOL ($65.67, -4.54%)**: 온체인 TVL이 $43.68억(-5.42%)으로 감소하며 하락세. 추가 뉴스 확인 필요.
+- **XRP ($0.8218, -3.39%)**: 미 정부 경고 이후, 2027년까지 XRP 레저(XRP Ledger)의 양자 방어체계 구축을 최우선 과제로 지정.
 
 ## 3. 🏦 RWA & 기관 서클 생태계 (CRCL, ONDO, LINK)
-- CRCL price: {'last': 46.6373, 'chg_pct_1d': -7.447, 'symbol': 'CRCL', 'source': 'yahoo'}
-- CRCL tvl: None
-- ONDO price: {'last': 0.2666, 'chg_pct_1d': -3.383, 'symbol': 'ONDO-USD', 'source': 'yahoo'}
-- ONDO tvl: {'slug': 'ondo-finance', 'name': 'Ondo Finance', 'tvl_usd': 0.0, 'tvl_chg_pct_approx': None, 'url': 'https://defillama.com/protocol/ondo-finance'}
-- LINK price: {'last': 8.586, 'chg_pct_1d': -2.822, 'symbol': 'LINK-USD', 'source': 'yahoo'}
-- LINK tvl: {'slug': 'chainlink', 'name': 'Chainlink', 'tvl_usd': 1637827672.0, 'tvl_chg_pct_approx': -2.1, 'url': 'https://defillama.com/protocol/chainlink'}
+- **CRCL ($45.61, -9.49%)**: 큰 폭의 주가 하락에도 불구하고, ARK Invest가 수개월 만에 최대 규모로 서클(CRCL) 및 코인베이스 주식을 저가 매수. (Arc 메인넷 및 실적 세부: 확인 필요)
+- **ONDO ($0.2558, -4.43%)**: 시장 침체로 하락세. TVL 및 온체인 개별 이슈는 확인 필요.
+- **LINK ($8.501, -1.18%)**: TVL은 $15.9억(-2.65%) 기록. 개별 뉴스는 확인 필요.
 
 ## 4. 🤖 AI & DePIN (TAO)
-- TAO: {'source': 'coingecko', 'last': 174.02, 'chg_pct_1d': -5.34}
+- **TAO ($168.39, -0.97%)**: OpenAI 실적 발표발 글로벌 AI/테크주 투매 여파에 영향을 받으며 약보합 유지. 서브넷 및 AI 칩 관련 개별 이슈는 확인 필요.
 
 ## 5. 💡 오늘 하루 체크할 핵심 포인트 (3줄 요약)
-- 매크로(DXY/US10Y)와 BTC ETF 수급 동시 점검
-- CRCL/ONDO/LINK RWA 플로우와 TAO 서브넷 헤드라인 재확인
+1. NSA·미 정부의 양자 암호화 경고 및 테크주 투매로 BTC가 $50,000선까지 위협받는 단기 변동성 확대.
+2. 메타플래닛의 4억 달러 BTC 매도 가능성 및 초기 마이너 이동 등 수급 측면의 불확실성 지속.
+3. CRCL에 대한 ARK의 저가 매수세 진입 확인, 미 고용 지표 발표 전 매크로 및 달러 향방 주시 필요.
 
-🎯 대표님의 현재 평단가 대비 실전 대응 전략: 평단 대비 손실 구간은 거미줄 체결 후 평단 하향을 확인하고, 수익 구간은 분할 익절·비중 조절을 검토 (LLM dry-run 플레이스홀더).
+🎯 대표님의 현재 평단가 대비 실전 대응 전략: 전 종목 평단가 대비 손실 구간(-30%~-75%)이나 양자 이슈 악재와 테크 투매가 중첩된 과매도 구간이므로, 패닉 셀보다는 ARK 등 기관 저점 매수 동향과 미 고용 지표 결과를 확인하며 관망하는 전략을 권장합니다.
