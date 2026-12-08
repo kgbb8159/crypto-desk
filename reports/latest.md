@@ -1,27 +1,35 @@
-# 📅 [2026-12-07] 크립토 & 매크로 모닝 브리핑
+# 📅 [2026-12-08] 크립토 & 매크로 모닝 브리핑
+
+> DRY_RUN/폴백 초안 — LLM 요약 전 원천 데이터 요약
 
 ## 1. 🌐 거시경제 & 매크로 지표
-- **달러인덱스(DXY)**: 104.673 (-0.216%) 소폭 하락하며 강세 흐름 일부 완화.
-- **미 10년물 국채금리(US10Y)**: 5.004% (-0.358%)로 5%선 경계에서 소폭 하락. S&P500은 7,222.54(-1.021%)로 약세 마감.
-- **연준 금리 경로 & 매크로 이벤트**: 이번 주는 연준(Fed) FOMC 금리 결정 및 미 CPI(소비자물가지수) 발표가 예정된 '주요 매크로 위크'로, 연준의 향후 금리 인하 속도 커뮤니케이션에 따른 단기 변동성 확대에 유의 필요.
+- DXY: 104.816 (0.168%)
+- US10Y: 5.004 (-0.358%)
+- SPX: 7222.54 (-1.021%)
 
-## 2. 🪙 핵심 종목별 주요 이슈 (BTC, ETH, SOL, XRP)
-- **BTC ($47,605.24, +2.58%)**: 2021년 이후 최대 규모의 변동성/청산 장세를 겪은 후 4.7만 달러 선으로 반등. OpenAI·Anthropic 등 AI 기업들의 암호화 위협 일축 및 양자 내성 결제 수수료 대폭 절감($200→$1 수준) 소식이 투심을 안정시킴. 바이낸스가 24.8만 BTC($110억 상당)를 신규 지갑으로 이동. (현물 ETF 수급은 직전 대량 유출 이후 최신 데이터 확인 필요)
-- **ETH ($1,452.25, +1.47%)**: 1.4천 달러 선에서 소폭 기술적 반등. 개별 헤드라인 및 ETF 수급 데이터는 확인 필요.
-- **SOL ($59.62, -2.66%)**: 온체인 TVL은 $4.13B(+2.43%)로 견조하나, 단기 가격은 약세 흐름 지속. 개별 호재 확인 필요.
-- **XRP ($0.7914, +2.77%)**: 네트워크 리부트 없이 양자 내성 보안 테스트를 성공적으로 진행했다는 소식에 반등세 연출.
+## 2. 🪙 핵심 종목별 주요 이슈 (BTC, ETH, SOL)
+- BTC: {'last': 47546.8516, 'chg_pct_1d': 0.303, 'symbol': 'BTC-USD', 'source': 'yahoo'}
+  - Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans
+  - Bitcoin developers propose new security upgrade as cryptography fears rock markets
+  - Quantum-safe bitcoin payments now cost about $1, down from as much as $200
+- ETH: {'last': 1444.61, 'chg_pct_1d': 0.174, 'symbol': 'ETH-USD', 'source': 'yahoo'}
+  - Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains
+- SOL: {'last': 60.0, 'chg_pct_1d': 1.269, 'symbol': 'SOL-USD', 'source': 'yahoo'}
 
 ## 3. 🏦 RWA & 기관 서클 생태계 (CRCL, ONDO, LINK)
-- **CRCL ($45.57, +1.95%)**: 뉴욕증권거래소(NYSE) 모기업인 ICE가 24시간 거래 확대에 맞춰 선물 거래 담보 자산으로 Circle의 USDC를 채택했다고 발표하며 기관 채택 모멘텀 형성. (Arc 메인넷 관련 최신 세부 현황은 확인 필요)
-- **ONDO ($0.2284, -0.98%) / LINK ($7.481, -0.96%)**: 체인링크 TVL은 $1.565B(-0.75%) 기록. 개별 온체인 이슈는 확인 필요.
-- **RWA 정책**: 영국 금융당국이 디지털 국채(Digital Gilt) 도입과 연계하여 2028년 중반을 목표로 토큰화 증권 규제안을 정립하겠다고 발표.
+- CRCL price: {'last': 45.57, 'chg_pct_1d': 1.946, 'symbol': 'CRCL', 'source': 'yahoo'}
+- CRCL tvl: None
+  - NYSE owner ICE turns to Circle’s USDC for futures collateral as Wall Street embraces longer hours
+- ONDO price: {'last': 0.2268, 'chg_pct_1d': 0.42, 'symbol': 'ONDO-USD', 'source': 'yahoo'}
+- ONDO tvl: {'slug': 'ondo-finance', 'name': 'Ondo Finance', 'tvl_usd': 0.0, 'tvl_chg_pct_approx': None, 'url': 'https://defillama.com/protocol/ondo-finance'}
+- LINK price: {'last': 7.493, 'chg_pct_1d': 0.916, 'symbol': 'LINK-USD', 'source': 'yahoo'}
+- LINK tvl: {'slug': 'chainlink', 'name': 'Chainlink', 'tvl_usd': 1572187458.0, 'tvl_chg_pct_approx': 0.029, 'url': 'https://defillama.com/protocol/chainlink'}
 
 ## 4. 🤖 AI & DePIN (TAO)
-- **TAO ($153.58, -2.58%)**: 시장 전반의 AI 암호화 보안 논쟁 및 매크로 관망세 속에 약보합 흐름 유지. 서브넷 및 AI 칩 연동 신규 이슈는 확인 필요.
+- TAO: {'source': 'coingecko', 'last': 155.2, 'chg_pct_1d': -1.455}
 
 ## 5. 💡 오늘 하루 체크할 핵심 포인트 (3줄 요약)
-1. 양자 컴퓨터 보안 우려 일축 및 결제 수수료 인하 소식으로 BTC가 4.7만 달러 대 진정세를 보이나 꼬리 위험(Tail Risk) 유의.
-2. 미 10년물 금리 5.0% 수준과 이번 주 예정된 연준 FOMC 금리 결정 및 CPI 발표 전 관망세 심화.
-3. ICE의 USDC 선물 담보 채택 등 서클(CRCL) 중심의 실물 금융 결합 호재 지속 관찰.
+- 매크로(DXY/US10Y)와 BTC ETF 수급 동시 점검
+- CRCL/ONDO/LINK RWA 플로우와 TAO 서브넷 헤드라인 재확인
 
-🎯 대표님의 현재 평단가 대비 실전 대응 전략: 전 종목 손실 폭(-38%~-75%, 전체 -57.56%)이 깊은 상황이므로, 이번 주 연준 FOMC 금리 발표 전까지 추매를 자제하고 현금을 확보한 채 시장 바닥 확인 후 리밸런싱 타이밍을 잡는 전략을 추천합니다.
+🎯 대표님의 현재 평단가 대비 실전 대응 전략: 평단 대비 손실 구간은 거미줄 체결 후 평단 하향을 확인하고, 수익 구간은 분할 익절·비중 조절을 검토 (LLM dry-run 플레이스홀더).
