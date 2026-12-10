@@ -1,26 +1,35 @@
-# 📅 [2026-12-09] 크립토 & 매크로 모닝 브리핑
+# 📅 [2026-12-10] 크립토 & 매크로 모닝 브리핑
+
+> DRY_RUN/폴백 초안 — LLM 요약 전 원천 데이터 요약
 
 ## 1. 🌐 거시경제 & 매크로 지표
-- **DXY / 국채금리**: 달러 인덱스(DXY)는 104.579(-0.154%), 미 10년물 국채금리(US10Y)는 4.937%(-1.339%)로 소폭 하락. S&P500은 7,258.07(+0.014%)로 보합권 마감.
-- **연준 금리 경로**: 연준이 예상대로 기준금리를 25bp 인상함과 동시에 내년 최소 2차례 추가 인상을 시사하면서 매크로 긴축 장기화 우려가 가중됨.
+- DXY: 104.997 (0.332%)
+- US10Y: 4.951 (0.284%)
+- SPX: 7258.0698 (0.014%)
 
 ## 2. 🪙 핵심 종목별 주요 이슈 (BTC, ETH, SOL)
-- **BTC ($50,187.76, +6.11%)**: 연준 금리 인상 여파로 $50,000선으로 일시 후퇴 후 반등. 내재변동성(IV)은 170% 폭등 후 진정세. 2009년 초기 채굴자 물량 1.93만 BTC가 거래소가 아닌 외부 주소로 이동. 구글의 양자 컴퓨터 공격 모델링 뉴스가 유출되었으나 실존하지 않는 장비로 확인됨. 현물 ETF는 최근 유출세 지속.
-- **ETH ($1,504.21, +5.28%)**: 이더리움 재단이 양자 컴퓨터 및 AI 공격 위협에 대응하기 위해 네트워크 보안 '전투 모드(War mode)'에 진입. (현물 ETF 수급: 확인 필요)
-- **SOL ($61.96, +3.87%)**: 마스터카드, 스트라이프, 코인베이스 등과 협력해 양자 위협 사전 대응 체계 구축 발표. TVL은 $4.33B(+5.43%)로 증가.
-- *(참고) XRP($0.8121, +2.94%): 랜딩 기능 출시 전 이중 청구 가능 결함을 발견하여 수정 완료.*
+- BTC: {'last': 48052.8398, 'chg_pct_1d': -4.695, 'symbol': 'BTC-USD', 'source': 'yahoo'}
+  - Bitcoin traders still have their seat belts on
+  - Dormant bitcoin address moves $28 million after 15 years
+  - Live updates: U.S. spot bitcoin ETFs attract $803 million over three days
+- ETH: {'last': 1469.75, 'chg_pct_1d': -2.64, 'symbol': 'ETH-USD', 'source': 'yahoo'}
+  - Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect
+- SOL: {'last': 60.11, 'chg_pct_1d': -3.645, 'symbol': 'SOL-USD', 'source': 'yahoo'}
+  - Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board
 
 ## 3. 🏦 RWA & 기관 서클 생태계 (CRCL, ONDO, LINK)
-- **CRCL ($48.78, +5.08%)**: 미 재무부와 OCC가 불법 자금 통제를 위한 GENIUS 법안 기반의 스테이블코인 규제안을 마무리 중. (CRCL 자체 실적 및 Arc 메인넷 관련 최신 이슈: 확인 필요)
-- **ONDO ($0.2311, +2.86%)**: 온체인 TVL 데이터 업데이트 확인 필요.
-- **LINK ($7.505, +3.25%)**: DefiLlama 기준 TVL은 약 $1.53B(-2.94%) 기록.
+- CRCL price: {'last': 48.78, 'chg_pct_1d': 5.084, 'symbol': 'CRCL', 'source': 'yahoo'}
+- CRCL tvl: None
+- ONDO price: {'last': 0.2292, 'chg_pct_1d': -1.295, 'symbol': 'ONDO-USD', 'source': 'yahoo'}
+- ONDO tvl: {'slug': 'ondo-finance', 'name': 'Ondo Finance', 'tvl_usd': 0.0, 'tvl_chg_pct_approx': None, 'url': 'https://defillama.com/protocol/ondo-finance'}
+- LINK price: {'last': 7.426, 'chg_pct_1d': -1.808, 'symbol': 'LINK-USD', 'source': 'yahoo'}
+- LINK tvl: {'slug': 'chainlink', 'name': 'Chainlink', 'tvl_usd': 1530112864.0, 'tvl_chg_pct_approx': -0.539, 'url': 'https://defillama.com/protocol/chainlink'}
 
 ## 4. 🤖 AI & DePIN (TAO)
-- **TAO ($148.46, -0.81%)**: 매크로 금리 인상 압력 속 소폭 하락. (서브넷 활성화 및 AI 칩 연동 관련 세부 신규 이슈: 확인 필요)
+- TAO: {'source': 'coingecko', 'last': 150.62, 'chg_pct_1d': -0.691}
 
 ## 5. 💡 오늘 하루 체크할 핵심 포인트 (3줄 요약)
-1. 연준 25bp 금리 인상 및 2027년 추가 인상 가능성 시사로 매크로 긴축 부담 지속.
-2. BTC $50,000 수성 여부와 함께 L1 블록체인(ETH, SOL)의 양자 보안 대응 이슈 부각.
-3. 미국 GENIUS 법안 등 스테이블코인 및 RWA 관련 제도권 규제 정비 향방 주시.
+- 매크로(DXY/US10Y)와 BTC ETF 수급 동시 점검
+- CRCL/ONDO/LINK RWA 플로우와 TAO 서브넷 헤드라인 재확인
 
-🎯 대표님의 현재 평단가 대비 실전 대응 전략: 포트폴리오 전체 손실률(-55.54%) 및 연준의 매크로 긴축 기조를 감안해 현금을 최대한 보존하고, BTC의 $50,000 안착 및 시장 하방 리스크 완화 전까지는 알트코인 추가 매수를 자제하며 관망하는 전략을 추천합니다.
+🎯 대표님의 현재 평단가 대비 실전 대응 전략: 평단 대비 손실 구간은 거미줄 체결 후 평단 하향을 확인하고, 수익 구간은 분할 익절·비중 조절을 검토 (LLM dry-run 플레이스홀더).
