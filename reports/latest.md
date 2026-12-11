@@ -1,35 +1,28 @@
-# 📅 [2026-12-10] 크립토 & 매크로 모닝 브리핑
-
-> DRY_RUN/폴백 초안 — LLM 요약 전 원천 데이터 요약
+# 📅 [2026-12-11] 크립토 & 매크로 모닝 브리핑
 
 ## 1. 🌐 거시경제 & 매크로 지표
-- DXY: 104.997 (0.332%)
-- US10Y: 4.951 (0.284%)
-- SPX: 7258.0698 (0.014%)
+- **매크로 현황**: DXY(달러인덱스) 105.274(-0.375%), US10Y(미 10년물 금리) 4.929%(-0.162%), S&P500 7,046.57(-2.914%).
+- **연준 금리 경로 & CPI**: 11월 헤드라인 CPI는 하강했으나, 근원 인플레이션이 연준의 2% 목표치를 크게 상회하며 금리 부담이 지속. 
+- **증시 및 시장 충격**: 연준 금리 결정 및 CPI 발표 여파 속에서 AI 기술주 악재로 미 증시가 3% 가까이 폭락하고 아시아 기술주가 타격을 입으며 가상자산 시장으로 위험자산 기피 심리가 전이됨.
 
 ## 2. 🪙 핵심 종목별 주요 이슈 (BTC, ETH, SOL)
-- BTC: {'last': 48052.8398, 'chg_pct_1d': -4.695, 'symbol': 'BTC-USD', 'source': 'yahoo'}
-  - Bitcoin traders still have their seat belts on
-  - Dormant bitcoin address moves $28 million after 15 years
-  - Live updates: U.S. spot bitcoin ETFs attract $803 million over three days
-- ETH: {'last': 1469.75, 'chg_pct_1d': -2.64, 'symbol': 'ETH-USD', 'source': 'yahoo'}
-  - Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect
-- SOL: {'last': 60.11, 'chg_pct_1d': -3.645, 'symbol': 'SOL-USD', 'source': 'yahoo'}
-  - Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board
+- **BTC ($46,253.30, -1.33%)**: 증시 폭락 여파로 한때 $46,700선까지 급락. 골드만삭스가 비트코인 인컴 ETF 출시 계획을 전격 취소했으며, 마이크로스트래티지 등 비트코인 보유 기업들의 NAV 하회 우려가 심화됨. 구형 레저(Ledger) 지갑 도난 제보로 자금 이동 경보 발령.
+- **BTC 현물 ETF 수급**: 11월 23일(-5.69억 달러), 24일(-2.31억 달러), 25일(-4.53억 달러) 등 연속 대규모 순유출 지속.
+- **ETH ($1,432.78, -1.06%)**: 매크로 하락세에 연동해 약보합 유지 (현물 ETF 세부 수급은 확인 필요).
+- **SOL ($56.68, -2.07%)**: 디파이 TVL이 $4.01B(-5.79%)로 감소하며 단기 약세 흐름 지속.
+- **XRP ($0.7746, -0.76%)**: 일본 SBI 홀딩스가 XRP 재무 운용사인 Evernorth 관련 약 1억 달러의 평가손실에 직면.
 
 ## 3. 🏦 RWA & 기관 서클 생태계 (CRCL, ONDO, LINK)
-- CRCL price: {'last': 48.78, 'chg_pct_1d': 5.084, 'symbol': 'CRCL', 'source': 'yahoo'}
-- CRCL tvl: None
-- ONDO price: {'last': 0.2292, 'chg_pct_1d': -1.295, 'symbol': 'ONDO-USD', 'source': 'yahoo'}
-- ONDO tvl: {'slug': 'ondo-finance', 'name': 'Ondo Finance', 'tvl_usd': 0.0, 'tvl_chg_pct_approx': None, 'url': 'https://defillama.com/protocol/ondo-finance'}
-- LINK price: {'last': 7.426, 'chg_pct_1d': -1.808, 'symbol': 'LINK-USD', 'source': 'yahoo'}
-- LINK tvl: {'slug': 'chainlink', 'name': 'Chainlink', 'tvl_usd': 1530112864.0, 'tvl_chg_pct_approx': -0.539, 'url': 'https://defillama.com/protocol/chainlink'}
+- **CRCL ($45.88, -5.95%)**: 기술주 폭락 여파로 주가 조정세. 서클 및 Arc 메인넷 관련 당일 추가 헤드라인은 '확인 필요'.
+- **ONDO ($0.2146, -2.76%)**: RWA 섹터 투자 심리 위축으로 약세. (TVL 및 신규 온체인 호재는 확인 필요)
+- **LINK ($6.987, -2.52%)**: 체인링크 온체인 TVL은 $1.58B(+0.04%)로 방어 중이나 전체 시장 하락으로 가격은 약세.
 
 ## 4. 🤖 AI & DePIN (TAO)
-- TAO: {'source': 'coingecko', 'last': 150.62, 'chg_pct_1d': -0.691}
+- **TAO ($141.43, -7.80%)**: 글로벌 AI 기술주 폭락 우려가 가상자산 AI 섹터로 전파되며 7% 이상 급락. (신규 서브넷 및 AI 칩 연동 개별 이슈는 확인 필요)
 
 ## 5. 💡 오늘 하루 체크할 핵심 포인트 (3줄 요약)
-- 매크로(DXY/US10Y)와 BTC ETF 수급 동시 점검
-- CRCL/ONDO/LINK RWA 플로우와 TAO 서브넷 헤드라인 재확인
+1. 높은 근원 CPI와 미 증시(-2.9%) 폭락으로 인한 위험자산 기피 심리가 크립토 하방 압력을 가중 중.
+2. BTC 현물 ETF의 연속 대규모 순유출(-4.5억 달러 규모)과 골드만삭스의 ETF 철회로 기관 수급 이탈 우려 심화.
+3. TAO(-7.8%) 등 AI/DePIN 섹터의 변동성이 급증하고 있어 단기 지지선 확인이 최우선.
 
-🎯 대표님의 현재 평단가 대비 실전 대응 전략: 평단 대비 손실 구간은 거미줄 체결 후 평단 하향을 확인하고, 수익 구간은 분할 익절·비중 조절을 검토 (LLM dry-run 플레이스홀더).
+🎯 대표님의 현재 평단가 대비 실전 대응 전략: 전체 포트폴리오 손실률(-58.27%)이 깊어진 상황에서 매크로 충격과 BTC ETF 유출이 겹쳤으므로, 섣부른 추매보다는 현금을 온전히 보존하며 비트코인 $46k 지지 여부 및 거미줄 하방 매수 체결을 차분히 대기하는 관망 전략을 제언합니다.
