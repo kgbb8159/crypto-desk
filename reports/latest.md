@@ -1,33 +1,27 @@
-# 📅 [2026-12-13] 크립토 & 매크로 모닝 브리핑
-
-> DRY_RUN/폴백 초안 — LLM 요약 전 원천 데이터 요약
+# 📅 [2026-12-14] 크립토 & 매크로 모닝 브리핑
 
 ## 1. 🌐 거시경제 & 매크로 지표
-- DXY: 105.51 (-0.151%)
-- US10Y: 4.883 (-0.933%)
-- SPX: 7066.1699 (0.278%)
+- **달러인덱스(DXY)**: 105.536 (+0.03%)로 보합권 유지.
+- **미 국채 10년물 금리(US10Y)**: 4.883% (-0.93%)로 소폭 하락했으나 여전히 높은 수준을 유지하며 시장 압박.
+- **증시 및 연준 경로**: S&P500 지수는 7,066.17 (+0.28%)로 소폭 반등했으나, FOMC의 금리 경로 우려 및 고금리 장기화로 인해 시장 내 우량 자산과 비우량 자산이 갈리는 '다윈주의적 시장(Darwinian market)' 진입 가능성이 제기됨.
 
 ## 2. 🪙 핵심 종목별 주요 이슈 (BTC, ETH, SOL)
-- BTC: {'last': 47658.6289, 'chg_pct_1d': 0.119, 'symbol': 'BTC-USD', 'source': 'yahoo'}
-  - Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits
-  - A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error
-  - Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide
-- ETH: {'last': 1469.03, 'chg_pct_1d': 0.777, 'symbol': 'ETH-USD', 'source': 'yahoo'}
-- SOL: {'last': 57.26, 'chg_pct_1d': 0.299, 'symbol': 'SOL-USD', 'source': 'yahoo'}
+- **비트코인 (BTC)**: $47,583.43 (-0.04%). 9주 연속 하락세를 끊고 $48,000선 재진입을 시도 중이나 장기 추세 대비 33% 하회. 양자 컴퓨팅 위협 보안 논란('SHRINCS' 제안 우려) 및 AI발 기술주 매도세, 골드만삭스의 BTC 수익형 ETF 출시 철회, 바빌론(Babylon) 스테이킹 예치금 급감(-92%) 등 악재가 겹침. 현물 ETF는 최근 지속적인 순유출세 기록 중.
+- **이더리움 (ETH)**: $1,485.99 (+1.94%). 25일 스테이킹 대기열이 기존 '진입' 위주에서 '인출(언스테이킹)' 위주로 반전되며 매도 압력 우려 존재.
+- **솔라나 (SOL)**: $58.14 (+1.84%). 온체인 TVL은 약 40.1억 달러(+0.15%) 수준을 유지 중이며, 개별 악재 없이 가격 소폭 반등.
+- **리플 (XRP)**: $0.7893 (+1.52%). 주요 단기 헤드라인 없음(확인 필요).
 
 ## 3. 🏦 RWA & 기관 서클 생태계 (CRCL, ONDO, LINK)
-- CRCL price: {'last': 44.08, 'chg_pct_1d': -3.923, 'symbol': 'CRCL', 'source': 'yahoo'}
-- CRCL tvl: None
-- ONDO price: {'last': 0.2139, 'chg_pct_1d': -0.047, 'symbol': 'ONDO-USD', 'source': 'yahoo'}
-- ONDO tvl: {'slug': 'ondo-finance', 'name': 'Ondo Finance', 'tvl_usd': 0.0, 'tvl_chg_pct_approx': None, 'url': 'https://defillama.com/protocol/ondo-finance'}
-- LINK price: {'last': 7.201, 'chg_pct_1d': 1.02, 'symbol': 'LINK-USD', 'source': 'yahoo'}
-- LINK tvl: {'slug': 'chainlink', 'name': 'Chainlink', 'tvl_usd': 1608007500.0, 'tvl_chg_pct_approx': 0.14, 'url': 'https://defillama.com/protocol/chainlink'}
+- **서클 (CRCL)**: $44.08 (-3.92%). Arc 메인넷 및 서클 관련 신규 헤드라인 없음(확인 필요).
+- **체인링크 (LINK)**: $7.323 (+2.73%). TVL은 약 16.0억 달러(-0.06%)로 안정적 수준 유지.
+- **온도 파이낸스 (ONDO)**: $0.2178 (+1.80%). 디파이라마 집계 TVL 수치 업데이트 필요(0.0 달러 표기), 개별 호재 소식은 확인 필요.
 
 ## 4. 🤖 AI & DePIN (TAO)
-- TAO: {'source': 'coingecko', 'last': 148.84, 'chg_pct_1d': 1.586}
+- **비트텐서 (TAO)**: $149.45 (-0.82%). 최근 AI 섹터 전반의 조정 및 기술주 불안 심리가 연동되며 약보합세 보임. 신규 서브넷 이슈는 확인 필요.
 
 ## 5. 💡 오늘 하루 체크할 핵심 포인트 (3줄 요약)
-- 매크로(DXY/US10Y)와 BTC ETF 수급 동시 점검
-- CRCL/ONDO/LINK RWA 플로우와 TAO 서브넷 헤드라인 재확인
+1. 비트코인의 $48,000선 회복 여부와 양자 컴퓨팅 기술 악재 및 ETF 유출세 지속 여부 관망.
+2. 이더리움의 스테이킹 물량 인출 대기열 전환에 따른 단기 수급 부담 주시.
+3. 미 10년물 국채금리 고점 형성 여부와 연준 금리 경로에 따른 위험자산 차별화 대응.
 
-🎯 대표님의 현재 평단가 대비 실전 대응 전략: 평단 대비 손실 구간은 거미줄 체결 후 평단 하향을 확인하고, 수익 구간은 분할 익절·비중 조절을 검토 (LLM dry-run 플레이스홀더).
+🎯 대표님의 현재 평단가 대비 실전 대응 전략: 현재 전체 포트폴리오 손실률(-57.92%)이 깊은 만큼 공격적인 물타기보다는 현금을 확보한 채 BTC의 $48,000 지지 및 양자/스테이킹 수급 악재가 진정되는지 확인 후 분할 대응하는 것이 유효합니다.
