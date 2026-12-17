@@ -1,28 +1,33 @@
-# 📅 [2026-12-16] 크립토 & 매크로 모닝 브리핑
+# 📅 [2026-12-17] 크립토 & 매크로 모닝 브리핑
+
+> DRY_RUN/폴백 초안 — LLM 요약 전 원천 데이터 요약
 
 ## 1. 🌐 거시경제 & 매크로 지표
-- **달러 및 국채금리 랠리**: 달러 인덱스(DXY)가 106.64(+0.87%)로 상승하고 미 10년물 국채금리(US10Y)가 4.887%(+0.99%)로 오르며 강달러 및 고금리 압박이 가중되고 있습니다. S&P500은 6,954.43(+0.88%)을 기록했습니다.
-- **연준 금리 경로 우려**: 달러화의 강한 반등세와 금리 상승 속에서 연준의 고금리 기조 유지 가능성이 위험 자산 전반에 단기 하방 압력으로 작용하고 있습니다.
+- DXY: 106.62 (0.851%)
+- US10Y: 4.895 (1.157%)
+- SPX: 6974.0801 (1.17%)
 
 ## 2. 🪙 핵심 종목별 주요 이슈 (BTC, ETH, SOL)
-- **BTC ($42,886.51 / -3.05%)**: 강달러 여파로 $43,000 선을 위협받으며 하락 중이며, 3년 만에 타 알트코인 대비 하락 폭이 크게 나타나고 있습니다. MicroStrategy는 자사주 매입을 통해 BTC 최저 지지선(floor)을 $16,152로 낮췄으며, Gemini는 5,000만 달러 규모 예치 상품 환매 대응을 위해 BTC 매도 가능성을 시사했습니다. 현물 ETF 수급은 12월 초 순유출세를 보였습니다.
-- **ETH ($1,324.20 / -4.02%)**: 지속된 가격 슬럼프로 인해 시가총액 순위에서 Tether(USDT)에 2위 자리를 내어주는 약세를 보였습니다.
-- **SOL ($53.43 / -2.62%)**: TVL은 약 37.95억 달러(-2.67%)로 감소하며 매크로 하락장에 동반 약보합을 기록 중입니다.
-- **XRP ($0.7209 / -2.75%)**: 시장 전반의 투심 악화로 하락세를 보였으며 신규 개별 호재는 확인 필요.
+- BTC: {'last': 45029.4102, 'chg_pct_1d': 1.797, 'symbol': 'BTC-USD', 'source': 'yahoo'}
+  - For the first time in three years, bitcoin is falling harder than other coins
+  - Bitcoin's obituaries are back, and that's a good thing
+  - Live updates: Bitcoin recovers from worst levels as stocks post big gains
+- ETH: {'last': 1395.48, 'chg_pct_1d': 1.152, 'symbol': 'ETH-USD', 'source': 'yahoo'}
+- SOL: {'last': 55.47, 'chg_pct_1d': 1.096, 'symbol': 'SOL-USD', 'source': 'yahoo'}
 
 ## 3. 🏦 RWA & 기관 서클 생태계 (CRCL, ONDO, LINK)
-- **CRCL ($40.36 / -1.01%)**: 소폭 하락세를 보였으며, 실적 및 Arc 메인넷 관련 추가 헤드라인은 '확인 필요'.
-- **RWA 및 기관 토큰화 호재**: 
-  - **BlackRock**: 코인베이스 Base 네트워크상에서 iShares ETF 토큰화 펀드 접근성을 확대.
-  - **WisdomTree**: SEC로부터 규제 완화(Relief) 조치를 받아 16조 달러 규모의 ETF 시장 내 토큰화 진출 기반을 마련.
-- **ONDO ($0.1965 / -1.84%) & LINK ($6.761 / -2.35%)**: 기관 토큰화 산업 호재에도 불구하고 암호화폐 전반의 약세장 영향으로 하락세를 기록 중입니다 (LINK TVL $15.77억, -0.42%).
+- CRCL price: {'last': 40.71, 'chg_pct_1d': -0.147, 'symbol': 'CRCL', 'source': 'yahoo'}
+- CRCL tvl: None
+- ONDO price: {'last': 0.2073, 'chg_pct_1d': 3.564, 'symbol': 'ONDO-USD', 'source': 'yahoo'}
+- ONDO tvl: {'slug': 'ondo-finance', 'name': 'Ondo Finance', 'tvl_usd': 0.0, 'tvl_chg_pct_approx': None, 'url': 'https://defillama.com/protocol/ondo-finance'}
+- LINK price: {'last': 7.289, 'chg_pct_1d': 5.28, 'symbol': 'LINK-USD', 'source': 'yahoo'}
+- LINK tvl: {'slug': 'chainlink', 'name': 'Chainlink', 'tvl_usd': 1596240011.0, 'tvl_chg_pct_approx': 0.507, 'url': 'https://defillama.com/protocol/chainlink'}
 
 ## 4. 🤖 AI & DePIN (TAO)
-- **TAO ($147.32 / +1.15%)**: 전체 시장 하락세 속에서 1%대 반등하며 상대적 강세를 유지하고 있으나, 신규 서브넷 및 AI 칩 관련 세부 이슈는 '확인 필요'.
+- TAO: {'source': 'coingecko', 'last': 154.73, 'chg_pct_1d': 2.177}
 
 ## 5. 💡 오늘 하루 체크할 핵심 포인트 (3줄 요약)
-1. DXY(106.64) 및 미 10년물 금리(4.887%) 급등으로 인한 가상자산 시장 전반의 추가 하방 리스크 관리 필요.
-2. 비트코인 $43,000선 재시험 및 Gemini 환매용 BTC 매도 물량 출회 가능성 등 수급 불안 요인 주시.
-3. 블랙록·위스덤트리의 RWA 토큰화 규제 완화 호재가 ONDO, LINK 등 관련 섹터 하방 지지력으로 작동할지 관찰.
+- 매크로(DXY/US10Y)와 BTC ETF 수급 동시 점검
+- CRCL/ONDO/LINK RWA 플로우와 TAO 서브넷 헤드라인 재확인
 
-🎯 대표님의 현재 평단가 대비 실전 대응 전략: 보유 종목 전반의 손실률(-61.02%)이 누적된 상태이므로, 강달러 및 비트코인 수급 악재가 진정될 때까지 신규 추매를 자제하고 현금 비중을 방어하는 보수적 관망 대응을 권장합니다.
+🎯 대표님의 현재 평단가 대비 실전 대응 전략: 평단 대비 손실 구간은 거미줄 체결 후 평단 하향을 확인하고, 수익 구간은 분할 익절·비중 조절을 검토 (LLM dry-run 플레이스홀더).
