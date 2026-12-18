@@ -1,33 +1,27 @@
 # 📅 [2026-12-18] 크립토 & 매크로 모닝 브리핑
 
-> DRY_RUN/폴백 초안 — LLM 요약 전 원천 데이터 요약
-
 ## 1. 🌐 거시경제 & 매크로 지표
-- DXY: 106.306 (0.241%)
-- US10Y: 4.981 (0.201%)
-- SPX: 7219.23 (0.314%)
+- **DXY / US10Y:** 달러인덱스(DXY)는 106.29(+0.23%), 미 10년물 국채 금리(US10Y)는 4.98%(+0.16%)로 상승세를 나타내며 고금리·강달러 압력이 유지되고 있습니다.
+- **증시 동향:** S&P 500은 7,292.96(+1.34%)을 기록하며 기술주를 중심으로 강한 랠리를 펼쳤습니다.
+- **연준 금리 경로:** 현행 FOMC 및 금리 경로 관련 세부 발표 지표는 원시 데이터 내 미포함으로 '확인 필요'.
 
 ## 2. 🪙 핵심 종목별 주요 이슈 (BTC, ETH, SOL)
-- BTC: {'last': 45268.5898, 'chg_pct_1d': 1.108, 'symbol': 'BTC-USD', 'source': 'yahoo'}
-  - Bitcoin’s year in summary: More pain, less gain
-  - Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains
-  - Bitcoin developers pitch 'Waystone' to guard against quantum computers
-- ETH: {'last': 1477.6, 'chg_pct_1d': 2.952, 'symbol': 'ETH-USD', 'source': 'yahoo'}
-- SOL: {'last': 56.14, 'chg_pct_1d': 0.272, 'symbol': 'SOL-USD', 'source': 'yahoo'}
+- **BTC ($45,603.82, +1.86%):** 증시 반등과 연동되어 최악의 저점에서 벗어나 한때 $46,000 선을 회복했습니다. 하락장 속에서도 선물 미결제약정이 유지되고 있으며, 양자 컴퓨터 대비용 기술 안건 'Waystone'이 제안되었습니다. 현물 ETF는 12월 2일 기준 net +$190.2M 순유입을 기록했습니다.
+- **ETH ($1,497.05, +4.31%):** $1,500선 부근으로 반등했으나, 개별 헤드라인 뉴스 및 현물 ETF 수급은 소스 미비로 '확인 필요'.
+- **SOL ($57.43, +2.58%):** TVL은 $3.93B(+2.18%)로 소폭 회복했으나, 개별 호재 뉴스는 '확인 필요'.
+- **XRP ($0.7695, +1.11%):** 소폭 상승 흐름을 보였으며, 단기 이슈는 '확인 필요'.
 
 ## 3. 🏦 RWA & 기관 서클 생태계 (CRCL, ONDO, LINK)
-- CRCL price: {'last': 45.6399, 'chg_pct_1d': 1.739, 'symbol': 'CRCL', 'source': 'yahoo'}
-- CRCL tvl: None
-- ONDO price: {'last': 0.2085, 'chg_pct_1d': 1.282, 'symbol': 'ONDO-USD', 'source': 'yahoo'}
-- ONDO tvl: {'slug': 'ondo-finance', 'name': 'Ondo Finance', 'tvl_usd': 0.0, 'tvl_chg_pct_approx': None, 'url': 'https://defillama.com/protocol/ondo-finance'}
-- LINK price: {'last': 7.708, 'chg_pct_1d': 3.563, 'symbol': 'LINK-USD', 'source': 'yahoo'}
-- LINK tvl: {'slug': 'chainlink', 'name': 'Chainlink', 'tvl_usd': 1636532710.0, 'tvl_chg_pct_approx': 1.596, 'url': 'https://defillama.com/protocol/chainlink'}
+- **CRCL ($45.54, +1.52%):** 주가 소폭 상승. 서클 실적 및 Arc 메인넷 관련 주요 뉴스는 원시 데이터 부재로 '확인 필요'.
+- **ONDO ($0.2143, +4.13%):** 반등세 기록 중이나, 온체인 TVL 및 구체적 세부 뉴스는 '확인 필요'.
+- **LINK ($7.727, +3.82%):** Protocol TVL이 $1.65B(+2.29%) 수준을 나타내며 온체인 유동성 증가세를 유지 중입니다.
 
 ## 4. 🤖 AI & DePIN (TAO)
-- TAO: {'source': 'coingecko', 'last': 159.81, 'chg_pct_1d': 0.211}
+- **TAO ($162.75, -0.82%):** 시장 전반의 반등세 대비 소폭 약보합. 서브넷 및 AI 칩/매크로 연동 관련 최신 이슈는 '확인 필요'.
 
 ## 5. 💡 오늘 하루 체크할 핵심 포인트 (3줄 요약)
-- 매크로(DXY/US10Y)와 BTC ETF 수급 동시 점검
-- CRCL/ONDO/LINK RWA 플로우와 TAO 서브넷 헤드라인 재확인
+1. DXY(106.29)와 10년물 금리(4.98%) 상승에도 불구하고 S&P 500(+1.34%) 랠리에 힘입어 BTC($45.6k) 및 크립토 전반 기술적 반등 시도.
+2. 약세장 깊이에서도 BTC 선물 시장 참여자가 이탈하지 않는 온체인/선물 수급 펀더멘털 유지 확인.
+3. RWA(LINK 등) 및 메이저 알트코인의 유동성 회복세 속 연속성 여부 주시 필요.
 
-🎯 대표님의 현재 평단가 대비 실전 대응 전략: 평단 대비 손실 구간은 거미줄 체결 후 평단 하향을 확인하고, 수익 구간은 분할 익절·비중 조절을 검토 (LLM dry-run 플레이스홀더).
+🎯 대표님의 현재 평단가 대비 실전 대응 전략: 전체 포트폴리오 평가손실률(-57.03%)이 깊은 상태이므로 현 구간 추가 매수보다는 증시 연동 기술적 반등을 활용해 리스크 관리와 현금 비중 확보에 집중하는 전략을 추천합니다.
