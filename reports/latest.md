@@ -1,24 +1,34 @@
 # 📅 [2026-12-20] 크립토 & 매크로 모닝 브리핑
 
+> DRY_RUN/폴백 초안 — LLM 요약 전 원천 데이터 요약
+
 ## 1. 🌐 거시경제 & 매크로 지표
-- **달러 인덱스(DXY) & 미국채 10년물(US10Y)**: DXY는 106.29(+0.23%), US10Y 금리는 4.979%(+0.16%)로 상승세를 유지하며 고금리·강달러 환경이 지속되고 있습니다.
-- **증시 및 연준 금리 경로**: S&P 500지수는 7,301.33(+1.46%)으로 반등했으나, 5%에 육박하는 국채 금리와 연준(Fed)의 고금리 유지 경로 부담이 시중 유동성 상방을 억제하고 있습니다.
+- DXY: 106.29 (0.226%)
+- US10Y: 4.979 (0.161%)
+- SPX: 7301.3301 (1.455%)
 
 ## 2. 🪙 핵심 종목별 주요 이슈 (BTC, ETH, SOL)
-- **BTC ($46,405.99, +1.54%)**: 단기 6% 급등하며 $47,000 선을 타치했고, 약 3억 1,300만 달러 규모의 BTC·ETH 숏 포지션이 청산(Short Squeeze)되었습니다. 테더(Tether)는 비트코인 및 금 투자 관련 논란에 추가 자율 준비금 투입 가능성을 밝혔으며, 개발진은 양자 컴퓨터 방어용 ‘Waystone’ 기술을 제안했습니다. (현물 ETF 유출입은 변동성 지속)
-- **ETH ($1,544.88, +1.99%)**: BTC 강세 및 숏 청산 동력에 힙입어 1.99% 상승 반등했습니다.
-- **SOL ($59.34, +2.85%) / XRP ($0.781, +1.43%)**: 솔라나 TVL은 $40.63억(+0.86%)으로 늘어나며 반등 흐름을 주도했습니다. XRP는 단기 특이 뉴스 부재(확인 필요).
+- BTC: {'last': 46420.5898, 'chg_pct_1d': -1.331, 'symbol': 'BTC-USD', 'source': 'yahoo'}
+  - Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny
+  - Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts
+  - Bitcoin’s year in summary: More pain, less gain
+- ETH: {'last': 1537.83, 'chg_pct_1d': -1.633, 'symbol': 'ETH-USD', 'source': 'yahoo'}
+  - Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts
+- SOL: {'last': 60.24, 'chg_pct_1d': -0.07, 'symbol': 'SOL-USD', 'source': 'yahoo'}
 
 ## 3. 🏦 RWA & 기관 서클 생태계 (CRCL, ONDO, LINK)
-- **CRCL ($45.58, +1.61%)**: 소폭 반등했으나, 서클 실적 및 Arc 메인넷 관련 신규 공식 발표는 없음(확인 필요).
-- **ONDO ($0.219, +0.94%) / LINK ($7.833, +0.05%)**: 체인링크 온체인 TVL은 $16.52억(-0.21%) 수준을 유지 중입니다. ONDO 및 RWA 관련 세부 온체인 호재 호조는 추가 확인 필요.
+- CRCL price: {'last': 45.58, 'chg_pct_1d': 1.605, 'symbol': 'CRCL', 'source': 'yahoo'}
+- CRCL tvl: None
+- ONDO price: {'last': 0.2188, 'chg_pct_1d': -1.884, 'symbol': 'ONDO-USD', 'source': 'yahoo'}
+- ONDO tvl: {'slug': 'ondo-finance', 'name': 'Ondo Finance', 'tvl_usd': 0.0, 'tvl_chg_pct_approx': None, 'url': 'https://defillama.com/protocol/ondo-finance'}
+- LINK price: {'last': 7.92, 'chg_pct_1d': 0.21, 'symbol': 'LINK-USD', 'source': 'yahoo'}
+- LINK tvl: {'slug': 'chainlink', 'name': 'Chainlink', 'tvl_usd': 1651151384.0, 'tvl_chg_pct_approx': -0.241, 'url': 'https://defillama.com/protocol/chainlink'}
 
 ## 4. 🤖 AI & DePIN (TAO)
-- **TAO ($174.88, +2.88%)**: AI 및 DePIN 섹터의 전반적 기술적 반등으로 2.88% 상승했으나, 서브넷 및 AI 칩 연동 개별 뉴스는 부재(확인 필요).
+- TAO: {'source': 'coingecko', 'last': 173.37, 'chg_pct_1d': -3.532}
 
 ## 5. 💡 오늘 하루 체크할 핵심 포인트 (3줄 요약)
-1. **숏 퀴즈 이후 안착 여부**: 3억 달러 이상 청산으로 유도된 BTC $47,000 돌파 시도 후 기술적 지지 여부 점검.
-2. **미국채 10년물 금리 압박**: 4.979%에 달하는 국채 금리와 DXY(106.29) 강세가 랠리 지속성을 제약하는지 확인.
-3. **RWA·서클 모멘텀 확인**: CRCL 및 ONDO 등 보유 RWA 자산의 추가 개별 모멘텀 뉴스 확인 필요.
+- 매크로(DXY/US10Y)와 BTC ETF 수급 동시 점검
+- CRCL/ONDO/LINK RWA 플로우와 TAO 서브넷 헤드라인 재확인
 
-🎯 대표님의 현재 평단가 대비 실전 대응 전략: 전체 포트폴리오 손실률(-56.25%)이 깊은 상태에서 숏 청산발 단기 반등에 성급히 추격 매수하기보다, US10Y 5% 돌파 여부와 BTC 지지선을 확인하며 현금 비중을 방어하는 보수적 대기 전략을 추천합니다.
+🎯 대표님의 현재 평단가 대비 실전 대응 전략: 평단 대비 손실 구간은 거미줄 체결 후 평단 하향을 확인하고, 수익 구간은 분할 익절·비중 조절을 검토 (LLM dry-run 플레이스홀더).
