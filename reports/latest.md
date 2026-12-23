@@ -1,26 +1,35 @@
 # 📅 [2026-12-23] 크립토 & 매크로 모닝 브리핑
 
+> DRY_RUN/폴백 초안 — LLM 요약 전 원천 데이터 요약
+
 ## 1. 🌐 거시경제 & 매크로 지표
-- **매크로 현황**: 달러인덱스(DXY) 106.277(+0.11%), 미 10년물 국채금리 5.011%(+0.02%), S&P500 7349.16(+0.66%). 국채금리 5% 돌파 및 달러 강세 속에서도 증시는 강보합 유지.
-- **연준 및 정책 변수**: 현행 금리 경로 유지 부담감이 상존하는 가운데, SEC가 20년 된 월스트리트 주식 거래 규칙을 폐지하며 블록체인 기반 시장 개방의 길을 열었습니다. (세부 연준 발언 뉴스: 확인 필요)
+- DXY: 106.418 (0.243%)
+- US10Y: 5.024 (0.279%)
+- SPX: 7321.4502 (-0.377%)
 
 ## 2. 🪙 핵심 종목별 주요 이슈 (BTC, ETH, SOL)
-- **BTC**: $47,037.25 (+4.56%). Anthropic(Claude)의 암호학 업그레이드 관련 연구 노트 발표 영향으로 순간 $48,000선까지 급등. 아시아 반도체주 하락 시 $45,500선에서 주춤했으나 강세 반전. (한국 Bitmax의 BTC 전량 매도 계획 발표, 현물 ETF 최신 수급: 확인 필요)
-- **ETH**: $1,518.27 (+2.19%). 6년 간 휴면 상태였던 초기 투자자 지갑에서 1억 5,500만 달러 상당의 ETH가 이동하며 온체인 물량 변동성 포착.
-- **SOL**: $58.29 (+0.49%). TVL은 약 39.95억 달러(+1.07%)로 완만한 상승세 유지.
-- **XRP**: $0.7626 (+1.17%). 시장 전반의 반등세와 함께 소폭 상승.
+- BTC: {'last': 46278.3984, 'chg_pct_1d': -3.554, 'symbol': 'BTC-USD', 'source': 'yahoo'}
+  - Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes
+  - Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears
+  - Inside Claude's review of bitcoin's quantum defenses and the gaps it found
+- ETH: {'last': 1488.88, 'chg_pct_1d': -3.633, 'symbol': 'ETH-USD', 'source': 'yahoo'}
+  - Ethereum's plan to survive quantum computers favors its biggest ETH stakers
+- SOL: {'last': 58.1, 'chg_pct_1d': -3.82, 'symbol': 'SOL-USD', 'source': 'yahoo'}
 
 ## 3. 🏦 RWA & 기관 서클 생태계 (CRCL, ONDO, LINK)
-- **CRCL (Circle)**: $46.18 (+1.32%). 서클이 3억 달러 규모의 Variational 거래를 통해 주식 및 원유 등 암호화폐 스타일 파생상품 거래 시장에 진출하며 생태계 확장 진입.
-- **ONDO**: $0.1546 (+4.65%). RWA 섹터 반등세에 맞춰 상승. (TVL 데이터: 확인 필요)
-- **LINK**: $7.654 (-0.47%). TVL 약 17.14억 달러(-0.17%)로 소폭 조정.
+- CRCL price: {'last': 45.85, 'chg_pct_1d': -0.715, 'symbol': 'CRCL', 'source': 'yahoo'}
+- CRCL tvl: None
+  - Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal
+- ONDO price: {'last': 0.1547, 'chg_pct_1d': -1.644, 'symbol': 'ONDO-USD', 'source': 'yahoo'}
+- ONDO tvl: {'slug': 'ondo-finance', 'name': 'Ondo Finance', 'tvl_usd': 0.0, 'tvl_chg_pct_approx': None, 'url': 'https://defillama.com/protocol/ondo-finance'}
+- LINK price: {'last': 7.564, 'chg_pct_1d': -4.045, 'symbol': 'LINK-USD', 'source': 'yahoo'}
+- LINK tvl: {'slug': 'chainlink', 'name': 'Chainlink', 'tvl_usd': 1710180772.0, 'tvl_chg_pct_approx': -0.367, 'url': 'https://defillama.com/protocol/chainlink'}
 
 ## 4. 🤖 AI & DePIN (TAO)
-- **TAO**: $160.69 (-3.74%). 중국의 기술 규제 강화에 따른 아시아 AI/반도체주 약세 여파로 단기 눌림목 형성. (서브넷 개별 호재: 확인 필요)
+- TAO: {'source': 'coingecko', 'last': 160.61, 'chg_pct_1d': -1.582}
 
 ## 5. 💡 오늘 하루 체크할 핵심 포인트 (3줄 요약)
-1. Anthropic의 기술 긍정론과 SEC 규제 완화 호재가 결합하며 BTC $47k 상방 돌파.
-2. 서클(CRCL)의 3억 달러 규모 신규 딜 등 RWA·기관 중심 자금 유입 모멘텀 주목.
-3. 미 10년물 국채금리 5% 돌파 및 6년 만의 ETH 고래 지갑 이동 등 상방 압력 속 변동성 요인 잔존.
+- 매크로(DXY/US10Y)와 BTC ETF 수급 동시 점검
+- CRCL/ONDO/LINK RWA 플로우와 TAO 서브넷 헤드라인 재확인
 
-🎯 대표님의 현재 평단가 대비 실전 대응 전략: 전체 포트폴리오 손실률(-56.79%)이 깊은 상태이므로, BTC $47k 반등에 따른 추격 매수보다는 국채금리 5%대 안착 여부를 확인하며 거미줄 하방 매수 타깃 가격대까지 관망하는 보수적 대응을 추천합니다.
+🎯 대표님의 현재 평단가 대비 실전 대응 전략: 평단 대비 손실 구간은 거미줄 체결 후 평단 하향을 확인하고, 수익 구간은 분할 익절·비중 조절을 검토 (LLM dry-run 플레이스홀더).
