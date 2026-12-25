@@ -1,26 +1,34 @@
 # 📅 [2026-12-25] 크립토 & 매크로 모닝 브리핑
 
+> DRY_RUN/폴백 초안 — LLM 요약 전 원천 데이터 요약
+
 ## 1. 🌐 거시경제 & 매크로 지표
-- **지표 현황**: DXY(달러인덱스) 106.06 (-0.29%), US10Y(미 국채 10년물 금리) 5.028% (보합), S&P500 7,430.93 (+0.71%).
-- **연준 & 매크로 향방**: 인플레이션 데이터가 추가 금리 인상 가능성을 시사하면서 매크로 하방 압력이 지속되고 있습니다. 미 국채 10년물 금리가 5.02% 수준의 고금리를 유지함에 따라 위험자산으로의 자금 유입이 제한적인 상황입니다.
+- DXY: 106.06 (-0.291%)
+- US10Y: 5.028 (0.0%)
+- SPX: 7430.9302 (0.711%)
 
 ## 2. 🪙 핵심 종목별 주요 이슈 (BTC, ETH, SOL)
-- **BTC ($49,484.34, +5.29%)**: 크리스마스 시즌 $50,000 돌파 시도에 실패한 후 $60,000 하락에 따른 삼각 수렴 형태를 형성 중입니다. $106억 규모의 대형 옵션 만기를 앞두고 트레이더들은 $35,000선까지 하방 헤지를 유지하고 있습니다. (현물 ETF는 12월 초 순유입세 유지, ETH ETF 수급은 확인 필요)
-- **ETH ($1,567.92, +2.87%)**: 양자 컴퓨터 대응 관련 업그레이드 계획이 대형 ETH 스테이커에게 유리하게 작동할 수 있다는 분석이 제기되었습니다.
-- **SOL ($61.51, +4.00%)**: SOL Strategies가 대출금 상환을 위해 9월 이후 보유 SOL의 35%를 매도했다는 소식이 전해졌으나, 온체인 TVL은 $40.98억(+1.95%) 수준으로 유지 중입니다.
-- **XRP ($0.8135, +5.03%)**: 바이낸스 매도 우위로 지난 한 달간 19% 하락한 후 단기 반등세를 나타내고 있습니다.
+- BTC: {'last': 49285.8516, 'chg_pct_1d': 0.2, 'symbol': 'BTC-USD', 'source': 'yahoo'}
+  - Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients
+  - China moves to ban building, selling and even storing bitcoin mining machines
+  - Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases
+- ETH: {'last': 1568.3, 'chg_pct_1d': 0.532, 'symbol': 'ETH-USD', 'source': 'yahoo'}
+- SOL: {'last': 60.95, 'chg_pct_1d': -0.502, 'symbol': 'SOL-USD', 'source': 'yahoo'}
+  - SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid
 
 ## 3. 🏦 RWA & 기관 서클 생태계 (CRCL, ONDO, LINK)
-- **CRCL ($47.91, +2.33%)**: 서클(Circle)이 주식·원유 등 파생상품 거래 시장 진출을 위해 Variational과 3억 달러 규모의 딜을 체결했습니다. (Arc 메인넷 및 분기 실적 상세: 확인 필요)
-- **ONDO ($0.1635, +1.06%)**: 주요 온체인/실적 헤드라인 부재(TVL $0, 추가 호재 확인 필요).
-- **LINK ($7.93, +2.91%)**: TVL $17.23억 (+0.077%) 기록하며 안정적인 프로토콜 수급을 유지 중입니다.
+- CRCL price: {'last': 47.91, 'chg_pct_1d': 2.328, 'symbol': 'CRCL', 'source': 'yahoo'}
+- CRCL tvl: None
+- ONDO price: {'last': 0.1578, 'chg_pct_1d': -4.248, 'symbol': 'ONDO-USD', 'source': 'yahoo'}
+- ONDO tvl: {'slug': 'ondo-finance', 'name': 'Ondo Finance', 'tvl_usd': 0.0, 'tvl_chg_pct_approx': None, 'url': 'https://defillama.com/protocol/ondo-finance'}
+- LINK price: {'last': 7.835, 'chg_pct_1d': -1.304, 'symbol': 'LINK-USD', 'source': 'yahoo'}
+- LINK tvl: {'slug': 'chainlink', 'name': 'Chainlink', 'tvl_usd': 1724183707.0, 'tvl_chg_pct_approx': 0.126, 'url': 'https://defillama.com/protocol/chainlink'}
 
 ## 4. 🤖 AI & DePIN (TAO)
-- **TAO ($168.62, -1.02%)**: 서브넷 확장 및 AI 칩 연동 관련 신규 헤드라인은 부재한 상황이며('확인 필요'), 매크로 고금리 여파로 단기 소폭 조정세를 보이고 있습니다.
+- TAO: {'source': 'coingecko', 'last': 168.08, 'chg_pct_1d': -1.814}
 
 ## 5. 💡 오늘 하루 체크할 핵심 포인트 (3줄 요약)
-1. 비트코인의 $50,000 저항선 재탈환 실패 및 $106억 옵션 만기 앞둔 $35,000 하방 헤지 물량 유의.
-2. 미 10년물 국채금리 5%대 유지와 추가 금리 인상 우려에 따른 매크로 유동성 제약.
-3. CRCL의 3억 달러 파생상품 거래 딜 등 개별 호재와 SOL 기관 매도물량 등 수급 악재의 혼재.
+- 매크로(DXY/US10Y)와 BTC ETF 수급 동시 점검
+- CRCL/ONDO/LINK RWA 플로우와 TAO 서브넷 헤드라인 재확인
 
-🎯 대표님의 현재 평단가 대비 실전 대응 전략: 포트폴리오 전체 손실률(-55.1%)과 $106억 옵션 만기 변동성에 대비해 추가 매수를 자제하고, BTC $50,000 돌파 여부를 확인하며 리스크를 관리하는 관망 전략을 추천합니다.
+🎯 대표님의 현재 평단가 대비 실전 대응 전략: 평단 대비 손실 구간은 거미줄 체결 후 평단 하향을 확인하고, 수익 구간은 분할 익절·비중 조절을 검토 (LLM dry-run 플레이스홀더).
