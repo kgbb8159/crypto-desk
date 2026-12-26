@@ -1,29 +1,33 @@
 # 📅 [2026-12-26] 크립토 & 매크로 모닝 브리핑
 
+> DRY_RUN/폴백 초안 — LLM 요약 전 원천 데이터 요약
+
 ## 1. 🌐 거시경제 & 매크로 지표
-- **미국 10년물 국채 금리(US10Y):** 5.028% (전일 대비 보합, 고금리 수준 유지)
-- **달러 인덱스(DXY):** 106.06 (전일 대비 -0.291% 소폭 하락)
-- **증시 및 규제 환경:** S&P 500은 7,430.93(+0.711%)으로 상승. 연준의 현행 금리 경로 및 매크로 경계감이 이어지는 가운데, SEC가 월가와 크립토 간의 경계를 완화하고 있다는 소식이 전해지며 장기적인 시장 접근성 개선 기대감 반영.
+- DXY: 106.06 (-0.291%)
+- US10Y: 5.028 (0.0%)
+- SPX: 7430.9302 (0.711%)
 
 ## 2. 🪙 핵심 종목별 주요 이슈 (BTC, ETH, SOL)
-- **BTC:** $49,331.83 (-1.05%). 크리스마스 시즌 중 $50,000 돌파에 실패한 후 $60,000 하락에 따른 좁은 삼각수렴(tight triangle) 패턴 형성 중. 중국의 채굴기 제조·판매·보관 금지 조치와 러시아 스베르방크의 전 고객 대상 비트코인 거래 지원 등 악재와 호재가 상존. (현물 ETF 실시간 당일 수급은 확인 필요)
-- **ETH:** $1,575.67 (-0.77%). 개별 단기 모멘텀 부재 속 약보합세 지속 (현물 ETF 유출입 지표 확인 필요).
-- **SOL:** $60.09 (-2.07%). TVL은 약 40.66억 달러(-0.74%) 수준으로 소폭 감소.
-- **XRP (주요 이슈):** $0.8044 (-1.77%). 리플이 2027년 3월 투표를 목표로 양자 보안 업그레이드 일정을 앞당김.
+- BTC: {'last': 49467.5312, 'chg_pct_1d': -0.779, 'symbol': 'BTC-USD', 'source': 'yahoo'}
+  - Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds
+  - AI models built to catch bitcoin criminals look far better on paper than they are
+  - Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.
+- ETH: {'last': 1580.01, 'chg_pct_1d': -0.492, 'symbol': 'ETH-USD', 'source': 'yahoo'}
+- SOL: {'last': 60.27, 'chg_pct_1d': -1.778, 'symbol': 'SOL-USD', 'source': 'yahoo'}
 
 ## 3. 🏦 RWA & 기관 서클 생태계 (CRCL, ONDO, LINK)
-- **CRCL:** $47.91 (+2.33%). 개별 헤드라인 뉴스는 부재하나 소폭 반등.
-- **ONDO:** $0.1547 (-2.99%). TVL 수치 등 세부 온체인 수급 지표는 확인 필요.
-- **LINK:** $7.814 (-1.66%). TVL은 약 17.25억 달러(-0.03%) 수준 유지.
-- **RWA 관점:** SEC의 전통 금융과 가상자산 간 장벽 완화 기조가 RWA 토큰화 생태계의 중장기 수혜 요소로 작용할 전망.
+- CRCL price: {'last': 47.91, 'chg_pct_1d': 2.328, 'symbol': 'CRCL', 'source': 'yahoo'}
+- CRCL tvl: None
+- ONDO price: {'last': 0.1544, 'chg_pct_1d': -3.161, 'symbol': 'ONDO-USD', 'source': 'yahoo'}
+- ONDO tvl: {'slug': 'ondo-finance', 'name': 'Ondo Finance', 'tvl_usd': 0.0, 'tvl_chg_pct_approx': None, 'url': 'https://defillama.com/protocol/ondo-finance'}
+- LINK price: {'last': 7.839, 'chg_pct_1d': -1.343, 'symbol': 'LINK-USD', 'source': 'yahoo'}
+- LINK tvl: {'slug': 'chainlink', 'name': 'Chainlink', 'tvl_usd': 1727026234.0, 'tvl_chg_pct_approx': 0.117, 'url': 'https://defillama.com/protocol/chainlink'}
 
 ## 4. 🤖 AI & DePIN (TAO)
-- **TAO:** $177.24 (+5.24%). 주요 관망세 속에서 단기 상승 전환하며 상대적 강세 기록 (서브넷 개별 이슈는 확인 필요).
-- **AI 시장 연동:** 비트코인 선구자 에릭 부어히스의 10억 달러 규모 프라이빗 AI 기업 'Venice' 관련 조명 등 크립토-AI 융합 이슈 지속.
+- TAO: {'source': 'coingecko', 'last': 188.57, 'chg_pct_1d': 11.573}
 
 ## 5. 💡 오늘 하루 체크할 핵심 포인트 (3줄 요약)
-1. 비트코인의 $50,000 돌파 재시도 여부 및 삼각수렴 구간 이탈 방향성 확인.
-2. 5%대에 머물러 있는 미국 10년물 국채 금리(US10Y)의 추가 상승 여부와 DXY 향방.
-3. TAO 등 AI 섹터의 반등 지속 가능성 및 SEC 규제 완화 기조의 시장 영향 관망.
+- 매크로(DXY/US10Y)와 BTC ETF 수급 동시 점검
+- CRCL/ONDO/LINK RWA 플로우와 TAO 서브넷 헤드라인 재확인
 
-🎯 대표님의 현재 평단가 대비 실전 대응 전략: 현재 전체 포트폴리오 평가손실(-55.32%)이 깊은 구간이므로 성급한 추매보다는 BTC의 $50,000 안착과 US10Y 금리 하향 수렴을 확인한 후 관망 기조를 유지하는 전략을 권장합니다.
+🎯 대표님의 현재 평단가 대비 실전 대응 전략: 평단 대비 손실 구간은 거미줄 체결 후 평단 하향을 확인하고, 수익 구간은 분할 익절·비중 조절을 검토 (LLM dry-run 플레이스홀더).
