@@ -1,29 +1,34 @@
-# 📅 [2026-12-28] 크립토 & 매크로 모닝 브리핑
+# 📅 [2026-12-29] 크립토 & 매크로 모닝 브리핑
+
+> DRY_RUN/폴백 초안 — LLM 요약 전 원천 데이터 요약
 
 ## 1. 🌐 거시경제 & 매크로 지표
-- **달러 인덱스 (DXY)**: 106.47 (+0.39%) 상승 — 강달러 기조 지속으로 위험자산에 부담 작용.
-- **미국 10년물 국채금리 (US10Y)**: 5.04% (+0.24%) 상승 — 5% 대 고금리 진입으로 시중 유동성 위축 우려.
-- **미국 증시 (S&P 500)**: 7,416.90 (-0.19%) 소폭 하락.
-- **연준 및 지정학 요인**: 미국의 쿠바 군사 공격 등 지정학적 리스크 발발 및 트럼프 행정부의 대중국 반도체 규제 강화 기조가 매크로 변동성을 확대시키며 금·비트코인 등 주요 자산 가격 하락을 유발.
+- DXY: 106.455 (0.052%)
+- US10Y: 5.036 (0.159%)
+- SPX: 7418.9702 (-0.161%)
 
 ## 2. 🪙 핵심 종목별 주요 이슈 (BTC, ETH, SOL)
-- **BTC (비트코인)**: $48,489.31 (-1.52%) | 마운트곡스(Mt. Gox) 지갑에서 6개월간의 정적을 깨고 **16억 달러 규모의 BTC가 이동**하며 단기 물량 부담 심화. 대중국 반도체 규제 및 지정학적 악재로 $48,500 하회. (BTC 현물 ETF는 12/11 기준 -$1.97억 달러 순유출 기록). 2009년 출시 이후 첫 연간 채굴 난이도 하락 전망.
-- **ETH (이더리움)**: $1,541.31 (-2.30%) | 별도 호재 공백 속 매크로 하락세 연동 (ETF/온체인 세부 수급은 확인 필요).
-- **SOL (솔라나)**: $59.05 (-1.17%) | TVL은 약 40.29억 달러(-0.54%)로 소폭 감소하며 약보합세 유지.
-- **XRP (리플)**: $0.7629 (-3.34%) | 2017년부터 이어진 구조적 한계를 아직 해결하지 못했다는 시장 평가 우세.
+- BTC: {'last': 48936.1914, 'chg_pct_1d': -0.611, 'symbol': 'BTC-USD', 'source': 'yahoo'}
+  - Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks
+  - Bitcoin's quantum upgrade needs wallet rules, and now it has a draft
+  - Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity
+- ETH: {'last': 1572.23, 'chg_pct_1d': -0.337, 'symbol': 'ETH-USD', 'source': 'yahoo'}
+- SOL: {'last': 60.09, 'chg_pct_1d': 0.574, 'symbol': 'SOL-USD', 'source': 'yahoo'}
+  - Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks
 
 ## 3. 🏦 RWA & 기관 서클 생태계 (CRCL, ONDO, LINK)
-- **CRCL (서클)**: $46.19 (-3.59%) | 서클 실적 및 Arc 메인넷 관련 신규 데이터는 확인 필요.
-- **ONDO (온도 파이낸스)**: $0.1448 (-4.39%) | RWA 분야 전반의 약세와 함께 하락 (DeFiLlama 집계 TVL 수치는 확인 필요).
-- **LINK (체인링크)**: $7.43 (-3.48%) | TVL은 약 17.11억 달러(-0.34%) 수준 유지.
-- **RWA/규제 동향**: SEC가 월가와 크립토 간 장벽을 완화하고 있다는 토큰화 산업 긍정적 헤드라인 지속 공급 중.
+- CRCL price: {'last': 46.28, 'chg_pct_1d': -3.402, 'symbol': 'CRCL', 'source': 'yahoo'}
+- CRCL tvl: None
+- ONDO price: {'last': 0.149, 'chg_pct_1d': -1.597, 'symbol': 'ONDO-USD', 'source': 'yahoo'}
+- ONDO tvl: {'slug': 'ondo-finance', 'name': 'Ondo Finance', 'tvl_usd': 0.0, 'tvl_chg_pct_approx': None, 'url': 'https://defillama.com/protocol/ondo-finance'}
+- LINK price: {'last': 7.662, 'chg_pct_1d': -0.477, 'symbol': 'LINK-USD', 'source': 'yahoo'}
+- LINK tvl: {'slug': 'chainlink', 'name': 'Chainlink', 'tvl_usd': 1714186624.0, 'tvl_chg_pct_approx': -0.012, 'url': 'https://defillama.com/protocol/chainlink'}
 
 ## 4. 🤖 AI & DePIN (TAO)
-- **TAO (바텐서)**: $174.80 (-6.26%) | 미국 정부의 대중국 반도체 규제 승인 우려가 AI 섹터 전반의 투자 심리를 위축시키며 상대적으로 큰 폭의 조정 발생 (서브넷 개별 이슈는 확인 필요).
+- TAO: {'source': 'coingecko', 'last': 177.62, 'chg_pct_1d': -0.548}
 
 ## 5. 💡 오늘 하루 체크할 핵심 포인트 (3줄 요약)
-1. **마운트곡스 16억 달러 BTC 이동** 및 **지정학적 리스크(쿠바 공습)**로 인한 단기 매도 압력 극복 여부.
-2. **미국 10년물 국채금리 5.04% 진입**과 **DXY 106.47 상승**에 따른 매크로 유동성 압박 지속 관찰.
-3. BTC $48,500 지지선 탈환 여부 및 SEC의 RWA/토큰화 친화적 행보가 알트코인 반등 계기가 될지 주시.
+- 매크로(DXY/US10Y)와 BTC ETF 수급 동시 점검
+- CRCL/ONDO/LINK RWA 플로우와 TAO 서브넷 헤드라인 재확인
 
-🎯 대표님의 현재 평단가 대비 실전 대응 전략: 현재 포트폴리오 전체 손실률(-56.6%)과 마운트곡스 물량 압박이 겹친 구간이므로, 추가 뇌동매매를 지양하고 5%대 국채금리 진정 및 BTC $48.5k선 안착 여부를 확인하며 관망하는 전략을 권장합니다.
+🎯 대표님의 현재 평단가 대비 실전 대응 전략: 평단 대비 손실 구간은 거미줄 체결 후 평단 하향을 확인하고, 수익 구간은 분할 익절·비중 조절을 검토 (LLM dry-run 플레이스홀더).
