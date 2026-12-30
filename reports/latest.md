@@ -1,34 +1,24 @@
-# 📅 [2026-12-29] 크립토 & 매크로 모닝 브리핑
-
-> DRY_RUN/폴백 초안 — LLM 요약 전 원천 데이터 요약
+# 📅 [2026-12-30] 크립토 & 매크로 모닝 브리핑
 
 ## 1. 🌐 거시경제 & 매크로 지표
-- DXY: 106.517 (0.11%)
-- US10Y: 5.058 (0.437%)
-- SPX: 7396.9702 (-0.297%)
+- **주요 지표**: DXY 106.774 (-0.03%) | US10Y 5.064% (+0.56%) | S&P500 7,393.40 (-0.35%)
+- **매크로 요약**: 미국의 쿠바 군사 타격 등 지정학적 리스크 확대로 인해 미국 10년물 국채 금리가 5.06%를 돌파하며 급등했습니다. 고금리 압박과 지정학적 불안이 겹치면서 증시와 비트코인, 금 등 위험자산 전반에 하방 압력이 가중되고 있으며, 연준의 향후 금리 경로 및 FOMC 커뮤니케이션에 대한 시장 경계감이 고조된 상태입니다.
 
 ## 2. 🪙 핵심 종목별 주요 이슈 (BTC, ETH, SOL)
-- BTC: {'last': 48086.6406, 'chg_pct_1d': -1.794, 'symbol': 'BTC-USD', 'source': 'yahoo'}
-  - Kazakhstan starts adding locally mined bitcoin to state crypto reserve
-  - USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin
-  - Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks
-- ETH: {'last': 1539.49, 'chg_pct_1d': -2.123, 'symbol': 'ETH-USD', 'source': 'yahoo'}
-- SOL: {'last': 59.45, 'chg_pct_1d': -0.938, 'symbol': 'SOL-USD', 'source': 'yahoo'}
-  - Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks
+- **BTC ($48,546.91, -0.85%)**: 매크로 악재로 한때 $48,000 선을 하회했습니다. 파산 파산법원 보관 물량이던 마운트곡스(Mt. Gox) 지갑에서 6개월간의 침묵을 깨고 16억 달러 상당의 BTC가 이동하여 단기 매도 물량 우려가 불거졌습니다. 현물 ETF 수급은 지속적인 순유출(12/15 -$250.8M 등)세를 기록 중이며, USDT 시장 점유율 상승도 비트코인에 부담 요소입니다. 다만 카자흐스탄의 자국 채굴 BTC 국가 비축자산 편입 및 퀀텀 업그레이드 지갑 규칙 초안 공개 등 장기 호재도 함께 존재합니다.
+- **ETH ($1,568.84, -0.26%)**: 자산운용사 21Shares가 미국 사업 정리 일환으로 이더리움 현물 ETF 상장 폐지를 결정하면서 수급 모멘텀 약화가 이어지고 있습니다.
+- **SOL ($60.06, +0.08%)**: 21Shares의 SOL ETF 상장 폐지 소식에도 불구하고, 온체인 TVL이 약 40.8억 달러(+0.25%)로 견조함을 유지하며 소폭 상승 방어 중입니다.
 
 ## 3. 🏦 RWA & 기관 서클 생태계 (CRCL, ONDO, LINK)
-- CRCL price: {'last': 45.2465, 'chg_pct_1d': -2.233, 'symbol': 'CRCL', 'source': 'yahoo'}
-- CRCL tvl: None
-- ONDO price: {'last': 0.1459, 'chg_pct_1d': -2.465, 'symbol': 'ONDO-USD', 'source': 'yahoo'}
-- ONDO tvl: {'slug': 'ondo-finance', 'name': 'Ondo Finance', 'tvl_usd': 0.0, 'tvl_chg_pct_approx': None, 'url': 'https://defillama.com/protocol/ondo-finance'}
-- LINK price: {'last': 7.482, 'chg_pct_1d': -1.212, 'symbol': 'LINK-USD', 'source': 'yahoo'}
-- LINK tvl: {'slug': 'chainlink', 'name': 'Chainlink', 'tvl_usd': 1714164985.0, 'tvl_chg_pct_approx': -0.014, 'url': 'https://defillama.com/protocol/chainlink'}
+- **CRCL ($45.03, -2.70%)**: 서클 실적 및 Arc 메인넷 관련 원시 데이터 내 신규 헤드라인 없음 (확인 필요).
+- **RWA & 온체인 호재**: SEC가 증권사(Brokerage) 계좌를 통한 암호화폐 및 토큰화 자산(RWA) 거래 허용 제안을 검토 중이라는 소식이 전해져 장기 제도권 흡수 기대감이 형성되었습니다. 체인링크(LINK, $7.494) TVL은 약 17.14억 달러(-0.01%) 수준을 유지하고 있으며, ONDO($0.1452)의 세부 TVL 지표는 추가 확인이 필요합니다.
 
 ## 4. 🤖 AI & DePIN (TAO)
-- TAO: {'source': 'coingecko', 'last': 175.34, 'chg_pct_1d': 0.156}
+- **TAO ($175.86, -2.29%)**: 서브넷 업데이트 및 AI 칩/매크로 연동 관련 신규 데이터 없음 (확인 필요).
 
 ## 5. 💡 오늘 하루 체크할 핵심 포인트 (3줄 요약)
-- 매크로(DXY/US10Y)와 BTC ETF 수급 동시 점검
-- CRCL/ONDO/LINK RWA 플로우와 TAO 서브넷 헤드라인 재확인
+1. 지정학적 리스크(쿠바 사태)로 인한 미 10년물 국채 금리 5% 돌파 및 위험자산 약세 지속 여부.
+2. 마운트곡스(16억 달러) 물량 이동 및 BTC 현물 ETF 순유출에 따른 $48,000 선 지지력 검증.
+3. 21Shares의 ETH/SOL ETF 중단 등 상품 단기 악재와 SEC의 RWA 토큰화 제안 등 장기 호재의 상충.
 
-🎯 대표님의 현재 평단가 대비 실전 대응 전략: 평단 대비 손실 구간은 거미줄 체결 후 평단 하향을 확인하고, 수익 구간은 분할 익절·비중 조절을 검토 (LLM dry-run 플레이스홀더).
+🎯 대표님의 현재 평단가 대비 실전 대응 전략: 현재 전체 포트폴리오 손실률(-56.8%)과 미 국채 금리 급등(5.06%) 및 마운트곡스 매도 압력을 감안할 때 현금을 보존하고 비트코인의 $48,000 지지 여부를 확인한 후 신중하게 대응하는 것을 권장합니다.
