@@ -1,35 +1,27 @@
 # 📅 [2027-01-02] 크립토 & 매크로 모닝 브리핑
 
-> DRY_RUN/폴백 초안 — LLM 요약 전 원천 데이터 요약
-
 ## 1. 🌐 거시경제 & 매크로 지표
-- DXY: 107.44 (0.411%)
-- US10Y: 5.2 (2.848%)
-- SPX: 7265.6099 (-0.898%)
+- **DXY / 국채금리**: 미 달러인덱스(DXY)는 107.44(+0.41%), 미 10년물 국채금리(US10Y)는 5.20%(+2.85%)로 급등. S&P500은 7,265.61(-0.90%)로 하락.
+- **연준 금리 경로 & FOMC**: 공개된 FOMC 의사록이 '극매파(Full Hawk)'적 성향을 나타내며 나스닥 등 위험자산 하락 압력 가중.
+- **지정학·정책 변동성**: 미국의 이란 공습 개시 및 구리 관세 승인 영향으로 채권 시장 발작('새해 전야 채권 폭락')이 발생하며 비트코인 등 시장 전반에 악재로 작용.
 
-## 2. 🪙 핵심 종목별 주요 이슈 (BTC, ETH, SOL)
-- BTC: {'last': 46912.5898, 'chg_pct_1d': -4.887, 'symbol': 'BTC-USD', 'source': 'yahoo'}
-  - Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran
-  - 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes
-  - Bitcoin jumps above $51,000, and ZEC and DASH steal the show
-- ETH: {'last': 1530.61, 'chg_pct_1d': -4.194, 'symbol': 'ETH-USD', 'source': 'yahoo'}
-- SOL: {'last': 57.48, 'chg_pct_1d': -3.818, 'symbol': 'SOL-USD', 'source': 'yahoo'}
-  - Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds
+## 2. 🪙 핵심 종목별 주요 이슈 (BTC, ETH, SOL, XRP)
+- **BTC ($46,667.07, -1.43%)**: 중동 지정학적 리스크 격화로 한때 $47,000선이 무너진 후 약세 유지. 비트코인 개발진은 양자 컴퓨터 대응 관련 'Waystone' 제안 업데이트 진행 중. (현물 ETF는 12월 중순 기준 지속 순유출세 기록).
+- **ETH ($1,500.47, -3.12%)**: 매크로 악재 연동되며 3%대 하락. 개별 주요 뉴스 원문 부재 (ETF 수급 등 추가 확인 필요).
+- **SOL ($56.87, -2.90%)**: 코인베이스가 솔라나 입금 버그로 인해 8,750만 달러 규모의 자금을 해킹당했다고 밝혀 악재 반영. 온체인 TVL은 약 39.58억 달러(-2.76%).
+- **XRP ($0.7137, -2.15%)**: 위험자산 회피 심리로 동반 약세. 개별 헤드라인 부재.
 
 ## 3. 🏦 RWA & 기관 서클 생태계 (CRCL, ONDO, LINK)
-- CRCL price: {'last': 43.89, 'chg_pct_1d': 1.176, 'symbol': 'CRCL', 'source': 'yahoo'}
-- CRCL tvl: None
-- ONDO price: {'last': 0.1305, 'chg_pct_1d': -2.976, 'symbol': 'ONDO-USD', 'source': 'yahoo'}
-- ONDO tvl: {'slug': 'ondo-finance', 'name': 'Ondo Finance', 'tvl_usd': 0.0, 'tvl_chg_pct_approx': None, 'url': 'https://defillama.com/protocol/ondo-finance'}
-- LINK price: {'last': 7.122, 'chg_pct_1d': -3.759, 'symbol': 'LINK-USD', 'source': 'yahoo'}
-- LINK tvl: {'slug': 'chainlink', 'name': 'Chainlink', 'tvl_usd': 1707335950.0, 'tvl_chg_pct_approx': -0.132, 'url': 'https://defillama.com/protocol/chainlink'}
+- **CRCL ($43.89, +1.18%)**: 증시 하락 속 소폭 반등. 서클 실적 및 Arc 메인넷 관련 추가 헤드라인 부재 (확인 필요).
+- **ONDO ($0.1263, -6.65%)**: RWA 섹터 투심 악화로 급락. 온체인 TVL 지표 수치 미집계 (확인 필요).
+- **LINK ($6.974, -3.21%)**: 하락세 연동. 체인링크 TVL은 약 17.04억 달러(-0.32%) 수준 유지.
 
 ## 4. 🤖 AI & DePIN (TAO)
-- TAO: {'source': 'coingecko', 'last': 146.8, 'chg_pct_1d': -4.59}
-  - Bittensor founder pledges to repay users after reported $36 million TAO hack
+- **TAO ($143.64, -6.38%)**: 약 3,600만 달러 규모의 TAO 해킹 사건 보고 발생. Bittensor 창립자가 피해 사용자 보상을 약속했으나 단기 유동성 불안으로 6% 이상 급락.
 
 ## 5. 💡 오늘 하루 체크할 핵심 포인트 (3줄 요약)
-- 매크로(DXY/US10Y)와 BTC ETF 수급 동시 점검
-- CRCL/ONDO/LINK RWA 플로우와 TAO 서브넷 헤드라인 재확인
+1. 미국-이란 공습 및 매파적 FOMC 영향으로 미 10년물 금리가 5.2%를 돌파하며 위험자산 충격 지속.
+2. 솔라나 입금 버그 해킹($8,750만) 및 TAO 해킹($3,600만) 등 보안 악재로 개별 알트코인 변동성 확대.
+3. 비트코인 퀀텀 대응 개발('Waystone') 경과 및 미-이란 갈등의 추가 전개 여부 주시 필요.
 
-🎯 대표님의 현재 평단가 대비 실전 대응 전략: 평단 대비 손실 구간은 거미줄 체결 후 평단 하향을 확인하고, 수익 구간은 분할 익절·비중 조절을 검토 (LLM dry-run 플레이스홀더).
+🎯 대표님의 현재 평단가 대비 실전 대응 전략: 지정학적 리스크와 미 국채금리 급등(5.2%)으로 포트폴리오 전반의 손실폭(-58.85%)이 깊어진 상황이므로, 추가 매수를 자제하고 금리 및 중동 정세가 안정을 찾을 때까지 방어적 현금 관리를 유지하는 것을 권장합니다.
